@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayet Widget — Destek</title>
+<style>
+  :root { color-scheme: light dark; --metin:#16211c; --soluk:#5b6b63; --zemin:#fbfaf7; --cizgi:#e2ddd4; --vurgu:#2f6b45; }
+  @media (prefers-color-scheme: dark) {
+    :root { --metin:#e8ede9; --soluk:#9db3a8; --zemin:#0f1914; --cizgi:#25332c; --vurgu:#7dc79a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--zemin); color:var(--metin);
+         font:16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:40px 22px 80px; }
+  h1 { font-size:28px; line-height:1.25; margin:0 0 6px; letter-spacing:-.01em; }
+  h2 { font-size:19px; margin:32px 0 8px; letter-spacing:-.01em; }
+  .alt { color:var(--soluk); font-size:15px; margin:0 0 28px; }
+  .kutu { border:1px solid var(--cizgi); border-radius:12px; padding:16px 18px; margin:22px 0; }
+  .kutu p { margin:0; }
+  details { border-bottom:1px solid var(--cizgi); padding:12px 0; }
+  summary { cursor:pointer; font-weight:600; }
+  details p { margin:10px 0 2px; color:var(--metin); }
+  a { color:var(--vurgu); }
+  footer { margin-top:44px; padding-top:18px; border-top:1px solid var(--cizgi); color:var(--soluk); font-size:14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Ayet Widget — Destek</h1>
+  <p class="alt">Sorunuz, öneriniz veya bir hata bildiriminiz için buradayız.</p>
+
+  <div class="kutu">
+    <p><strong>E-posta:</strong> <a href="mailto:kemal.aslan.note@gmail.com">kemal.aslan.note@gmail.com</a><br>
+    Genellikle birkaç iş günü içinde yanıtlıyoruz. Bir hata bildiriyorsanız cihaz modelinizi ve iOS
+    sürümünüzü yazarsanız çok yardımcı olur.</p>
+  </div>
+
+  <h2>Sık sorulanlar</h2>
+
+  <details>
+    <summary>Widget'ı nasıl eklerim?</summary>
+    <p><strong>Kilit ekranı:</strong> Kilit ekranını uzun basılı tutun, "Özelleştir" &rsaquo; kilit ekranı &rsaquo;
+    saatin altındaki alana dokunun, listeden Ayet Widget'ı seçin.</p>
+    <p><strong>Ana ekran:</strong> Ana ekranda boş bir alanı uzun basılı tutun, sol üstteki + işaretine
+    dokunun, arama alanına Ayet Widget yazın ve boyutu seçip ekleyin.</p>
+    <p>Uygulama içinde <em>Uygulamalar &rsaquo; Kilit Ekranı widget'ları</em> bölümünde adım adım anlatım da var.</p>
+  </details>
+
+  <details>
+    <summary>Widget'ta içerik güncellenmiyor</summary>
+    <p>Widget'lar iOS tarafından belirli aralıklarla yenilenir; anında değişmeyebilir. Uygulamayı bir kez
+    açmak yenilemeyi tetikler. Ayrıca Ayarlar &rsaquo; Genel &rsaquo; Arka Planda Yenileme'nin açık olduğundan
+    emin olun.</p>
+  </details>
+
+  <details>
+    <summary>Namaz vakitleri Diyanet'ten farklı çıkıyor</summary>
+    <p>Uygulama <em>Uygulamalar &rsaquo; Namaz Vakitleri &rsaquo; Hesaplama Yöntemi</em> altında "Türkiye (Diyanet)"
+    yöntemini ve tek gölge (Şâfiî) ikindi hesabını varsayılan kullanır. Mezhep ayarını Hanefî yaparsanız
+    ikindi vakti Diyanet takviminden farklı çıkar. Şehir seçiminizin de doğru olduğundan emin olun.</p>
+  </details>
+
+  <details>
+    <summary>Hatırlatma bildirimleri gelmiyor</summary>
+    <p>Ayarlar &rsaquo; Bildirimler &rsaquo; Ayet Widget bölümünden izinlerin açık olduğunu kontrol edin.
+    Odaklanma (Focus) modları bildirimleri sessize alabilir. Uygulama içinde
+    <em>Uygulamalar &rsaquo; Hatırlatıcılar</em> bölümünden saatleri ve sıklığı ayarlayabilirsiniz.</p>
+  </details>
+
+  <details>
+    <summary>Aboneliğimi nasıl iptal ederim?</summary>
+    <p>iPhone'da Ayarlar &rsaquo; Apple Kimliğiniz &rsaquo; Abonelikler yolunu izleyin ve Ayet Widget'ı seçip
+    iptal edin. Abonelik, dönem sonuna kadar açık kalır. İptal işlemi Apple üzerinden yapılır, bizim
+    tarafımızdan yapılamaz.</p>
+  </details>
+
+  <details>
+    <summary>Aboneliğim yeni cihazımda görünmüyor</summary>
+    <p>Uygulamadaki ödeme ekranında "Geri Yükle" bağlantısına dokunun. Satın alma sırasında kullandığınız
+    Apple hesabıyla giriş yapmış olmanız gerekir.</p>
+  </details>
+
+  <details>
+    <summary>Metinlerin kaynağı nedir?</summary>
+    <p>Kullanılan meallerin lisans ve atıf bilgileri uygulama içinde
+    <em>Uygulamalar &rsaquo; Metin Kaynakları ve Lisanslar</em> ekranında listelenir. Hadis ve söz çevirileri ile
+    kıssa anlatımları uygulamanın kendi ifadesiyle yazılmıştır; her kaydın kaynağı kart üzerinde belirtilir.</p>
+  </details>
+
+  <details>
+    <summary>Bir metinde hata gördüm</summary>
+    <p>Lütfen ekran görüntüsüyle birlikte bize yazın. İçerik düzeltmelerini öncelikli ele alıyoruz.</p>
+  </details>
+
+  <h2>Gizlilik</h2>
+  <p>Uygulama kişisel veri toplamaz. Ayrıntılar için
+  <a href="./">gizlilik politikası</a> sayfasına bakabilirsiniz.</p>
+
+  <footer>
+    Ayet Widget · Kemal Aslan · <a href="mailto:kemal.aslan.note@gmail.com">kemal.aslan.note@gmail.com</a>
+  </footer>
+</main>
+</body>
+</html>
